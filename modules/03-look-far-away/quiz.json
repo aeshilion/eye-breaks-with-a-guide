@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "Final",
+    "questionText": "How often do you take this break when you look at a screen?",
+    "options": [
+      "Once a week",
+      "Every twenty minutes",
+      "Only when you are tired"
+    ],
+    "correctIndex": 1,
+    "explanation": "Twenty minutes, twenty feet, twenty seconds."
+  },
+  {
+    "kind": "Final",
+    "questionText": "How far away do you look?",
+    "options": [
+      "At least six metres, that is twenty feet",
+      "One arm’s length",
+      "To the edge of the table"
+    ],
+    "correctIndex": 0,
+    "explanation": "Six metres or more, for twenty seconds."
+  },
+  {
+    "kind": "Final",
+    "questionText": "Which spot outside do you choose?",
+    "options": [
+      "One close to the sun",
+      "One away from the sun",
+      "The window glass"
+    ],
+    "correctIndex": 1,
+    "explanation": "Something far away, and away from the sun."
+  }
+]

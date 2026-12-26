@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "Final",
+    "questionText": "How do you close your eyes in this break?",
+    "options": [
+      "As tightly as you can",
+      "Gently, without squeezing",
+      "Only one eye at a time"
+    ],
+    "correctIndex": 1,
+    "explanation": "Your eyelids rest without pressure."
+  },
+  {
+    "kind": "Final",
+    "questionText": "What tells you that the break is over?",
+    "options": [
+      "A soft tone",
+      "A bright light",
+      "A loud alarm"
+    ],
+    "correctIndex": 0,
+    "explanation": "You can keep your eyes closed until you hear the tone."
+  },
+  {
+    "kind": "Final",
+    "questionText": "It feels uncomfortable. What do you do?",
+    "options": [
+      "Press harder",
+      "Go on to the end",
+      "Stop"
+    ],
+    "correctIndex": 2,
+    "explanation": "This is a short break, not a treatment. Stop if it feels uncomfortable."
+  }
+]

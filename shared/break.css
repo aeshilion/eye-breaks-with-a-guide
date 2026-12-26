@@ -1,0 +1,47 @@
+/* The stage is 1280 x 720 and the player shrinks it: 0.35 on a tablet, 0.21 on a phone. So: few words, 60 px and more. */
+* { box-sizing: border-box; margin: 0; }
+html, body { width: 1280px; height: 720px; overflow: hidden; }
+body { position: relative; background: #14262c; color: #fff; font: 700 64px/1.14 "Avenir Next", "Segoe UI", system-ui, sans-serif; --plate: #0a1c26b8; }
+[hidden] { display: none !important; }
+#voice { position: absolute; inset: 0; width: 1280px; height: 720px; object-fit: cover; }
+.ai { position: absolute; left: 0; width: 500px; bottom: 24px; z-index: 7; pointer-events: none; text-align: center; font-size: 48px; text-shadow: 0 2px 6px #06141a, 0 0 22px #06141a, 0 0 22px #06141a; opacity: 0; transition: opacity .3s; }
+.showface:not(.gone) .ai, .figure:not(.run) .ai { opacity: 1; }
+/* Before the start */
+#intro { position: absolute; inset: 0; z-index: 6; display: flex; flex-direction: column; justify-content: center; gap: 28px; padding: 0 40px 0 560px; background: linear-gradient(to right, #0a1c2600 380px, #0a1c26a6 640px); }
+h1 { font-size: 84px; white-space: nowrap; line-height: 1.04; letter-spacing: -1px; }
+#intro p { font-weight: 600; font-size: 58px; }
+h1, #intro p { text-shadow: 0 2px 8px #06141a, 0 0 30px #06141a; }
+button { font: inherit; cursor: pointer; }
+.go { align-self: flex-start; min-width: 480px; height: 224px; border: 0; border-radius: 34px; background: #ffd166; color: #14262c; font-size: 92px; font-weight: 800; display: flex; align-items: center; justify-content: center; gap: 30px; }
+.go::before { content: ""; border-left: 58px solid; border-block: 36px solid transparent; }
+.go:focus-visible, #tap:focus-visible { outline: 12px solid #fff; outline-offset: -12px; }
+/* While it runs: one invisible button over everything pauses and goes on */
+#tap { position: absolute; inset: 0; z-index: 7; width: 100%; background: none; border: 0; color: inherit; }
+#pause { position: absolute; inset: 0; z-index: 8; pointer-events: none; display: none; place-content: center; text-align: center; background: #0a1c26c7; font-size: 84px; }
+.paused #pause { display: grid; }
+.paused * { animation-play-state: paused !important; }
+#say { position: absolute; z-index: 5; pointer-events: none; text-wrap: balance; top: 26px; left: 50%; width: max-content; max-width: 1200px; transform: translateX(-50%); padding: 14px 34px 20px; text-align: center; border-radius: 28px; background: var(--plate); }
+.showface #say { left: 540px; max-width: 712px; transform: none; text-align: left; }
+#say:empty { visibility: hidden; }
+#again { position: absolute; z-index: 9; right: 48px; bottom: 40px; min-width: 430px; }
+.rule #again { left: 40px; right: auto; }
+/* 1 Close your eyes */
+.eyes.dark #say { background: none; color: #b9c6d2; }
+/* 2 Follow the dot: the letters stay free */
+.dot #say { top: 16px; padding: 8px 30px 12px; font-size: 58px; }
+.dot #intro { align-items: center; justify-content: space-between; padding: 24px 40px; text-align: center; background: linear-gradient(#0a1c2699, #0a1c2600 30%, #0a1c2600 62%, #0a1c26d9 84%); }
+.dot #intro .go { align-self: center; order: 1; margin-top: 26px; }
+.dot #intro p { order: 2; max-width: 1000px; }
+/* 3 Look far away */
+#ring { position: absolute; right: 44px; bottom: 40px; width: 190px; height: 190px; border-radius: 50%; background: var(--plate); transform: rotate(-90deg); opacity: 0; transition: opacity .6s; }
+#ring circle { fill: none; stroke: #ffffff59; stroke-width: 14; }
+#ring circle + circle { stroke: #ffd166; stroke-dasharray: 100; stroke-dashoffset: 100; }
+.count #ring { opacity: 1; }
+.count #ring circle + circle { animation: ring 20s linear forwards; }
+@keyframes ring { to { stroke-dashoffset: 0; } }
+#rule { position: absolute; left: 540px; right: 28px; top: 24px; list-style: none; padding: 0; font-size: 60px; line-height: 1.05; }
+#rule li { display: flex; align-items: center; gap: 26px; height: 160px; margin-bottom: 14px; padding: 0 30px; border-radius: 28px; background: var(--plate); opacity: 0; transition: opacity .8s; }
+#rule b { font-size: 150px; line-height: 1; letter-spacing: -6px; font-weight: 800; color: #ffd166; }
+.r1 #rule li:nth-child(1), .r2 #rule li:nth-child(-n+2), .r3 #rule li { opacity: 1; }
+.window.rule #say { top: auto; bottom: 18px; left: 540px; transform: none; text-align: left; font-size: 60px; min-width: 712px; max-width: 712px; padding: 6px 30px 12px; }
+@media (prefers-reduced-motion: reduce) { * { transition-duration: .01s !important; } }

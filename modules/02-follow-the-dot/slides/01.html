@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Follow the dot</title>
+<link rel="stylesheet" href="../../../shared/break.css">
+</head>
+<body class="dot">
+<video id="voice" src="film.mp4" poster="poster.jpg" preload="auto" playsinline disablepictureinpicture aria-label="The letters L and R stand in a meadow. A glowing dot changes sides above them."></video>
+<p id="say"></p>
+<div id="intro">
+  <h1>Follow the dot</h1>
+  <p>A short break, not a treatment. Stop if it feels uncomfortable.</p>
+  <button class="go" id="start">Start</button>
+</div>
+<button id="tap" aria-label="Pause or go on" hidden></button>
+<div id="pause">Paused.<br>Tap to go on.</div>
+<button class="go" id="again" hidden>Again</button>
+<script id="cues" type="application/json">
+{"length": 63.33, "cues": [[0.15, "left", "Two letters on one line."],
+    [2.84, "left", "Look at the left one."],
+    [9.38, "right", "Now look at the right one."],
+    [11.57, "right", "The left one turns a little softer."],
+    [14.17, "right", "Only the spot you look at is truly clear."],
+    [21.19, "right", "Now follow the dot."],
+    [23.05, "right", "It changes sides with each soft click."],
+    [26.29, "right", "Ten clicks."],
+    [29.44, "left", "Ten clicks."],
+    [31.54, "right", "Ten clicks."],
+    [33.64, "left", "Ten clicks."],
+    [35.74, "right", "Ten clicks."],
+    [37.84, "left", "Ten clicks."],
+    [39.94, "right", "Ten clicks."],
+    [42.04, "left", "Ten clicks."],
+    [44.14, "right", "Ten clicks."],
+    [46.24, "left", "Ten clicks."],
+    [48.34, "right", "Ten clicks."],
+    [51.24, "rest", "Blink, and look away from the screen for a moment."]]}
+</script>
+<script src="../../../shared/break.js"></script>
+</body>
+</html>

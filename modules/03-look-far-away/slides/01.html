@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Look far away</title>
+<link rel="stylesheet" href="../../../shared/break.css">
+</head>
+<body class="window figure">
+<video id="voice" src="film.mp4" poster="poster.jpg" preload="auto" playsinline disablepictureinpicture aria-label="A meadow with an oak. A raised thumb in front, and far away the tree, become sharp in turns."></video>
+<p class="ai">AI figure, AI voice</p>
+<svg id="ring" viewBox="0 0 100 100"><circle cx="50" cy="50" r="40" pathLength="100"/><circle cx="50" cy="50" r="40" pathLength="100"/></svg>
+<ul id="rule"><li><b>20</b><span>minutes, then<br>take a break</span></li><li><b>20</b><span>feet away<br>(6 metres)</span></li><li><b>20</b><span>seconds<br>of looking</span></li></ul>
+<p id="say"></p>
+<div id="intro">
+  <h1>Look far away</h1>
+  <p>A short break, not a treatment. Stop if it feels uncomfortable.</p>
+  <button class="go" id="start">Start</button>
+</div>
+<button id="tap" aria-label="Pause or go on" hidden></button>
+<div id="pause">Paused.<br>Tap to go on.</div>
+<button class="go" id="again" hidden>Again</button>
+<script id="cues" type="application/json">
+{"length": 98.94, "cues": [[0.15, "face far", "Sit where you can look out of a window."],
+    [3.25, "face near", "Stretch out one arm and hold up your thumb."],
+    [6.85, "face near", "Look at your thumb."],
+    [8.8, "face near gone", "Look at your thumb."],
+    [10.52, "far", "Look past your thumb, at something far away outside."],
+    [15.4, "far", "Choose a spot away from the sun."],
+    [17.8, "far", "You may see two thumbs. That is fine."],
+    [24.11, "far", "At each soft click, change: thumb, far away."],
+    [31.48, "far", "Eight clicks."],
+    [34.63, "near", "Eight clicks."],
+    [36.73, "far", "Eight clicks."],
+    [38.83, "near", "Eight clicks."],
+    [40.93, "far", "Eight clicks."],
+    [43.03, "near", "Eight clicks."],
+    [45.13, "far", "Eight clicks."],
+    [47.23, "near", "Eight clicks."],
+    [49.33, "far", "Eight clicks."],
+    [52.03, "view", "Put your arm down."],
+    [53.91, "view", "Keep looking far away for twenty seconds."],
+    [57.51, "view", "A soft tone ends the break."],
+    [59.61, "view count", ""],
+    [81.6, "view count face", ""],
+    [82.22, "face rule", ""],
+    [84.82, "face rule r1", ""],
+    [86.82, "face rule r2", ""],
+    [90.82, "face rule r3", ""],
+    [93.62, "face rule r3 next", "Your next break is in twenty minutes."],
+    [97.0, "far rule r3 next", "Your next break is in twenty minutes."]]}
+</script>
+<script src="../../../shared/break.js"></script>
+</body>
+</html>

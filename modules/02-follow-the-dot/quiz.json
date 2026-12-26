@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "Final",
+    "questionText": "You look at the letter on the right. What happens to the one on the left?",
+    "options": [
+      "It turns a little softer",
+      "It turns sharper",
+      "It moves"
+    ],
+    "correctIndex": 0,
+    "explanation": "Only the spot you look at is truly clear."
+  },
+  {
+    "kind": "Final",
+    "questionText": "When does the dot change sides?",
+    "options": [
+      "When you blink",
+      "With each soft click",
+      "When you tap"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ten clicks, then the dot stops."
+  },
+  {
+    "kind": "Final",
+    "questionText": "What do you do after the last click?",
+    "options": [
+      "Blink, and look away from the screen",
+      "Move closer to the screen",
+      "Start to read"
+    ],
+    "correctIndex": 0,
+    "explanation": "Look away from the screen for a moment."
+  }
+]

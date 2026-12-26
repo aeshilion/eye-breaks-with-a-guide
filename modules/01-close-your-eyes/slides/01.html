@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Close your eyes</title>
+<link rel="stylesheet" href="../../../shared/break.css">
+</head>
+<body class="eyes figure">
+<video id="voice" src="film.mp4" poster="poster.jpg" preload="auto" playsinline disablepictureinpicture aria-label="A meadow with an old oak at sunset. A woman in a work shirt speaks, then it gets dark, and at the end the sun comes up."></video>
+<p class="ai">AI figure, AI voice</p>
+<p id="say"></p>
+<div id="intro">
+  <h1>Close your eyes</h1>
+  <p>A short break, not a treatment. Stop if it feels uncomfortable.</p>
+  <button class="go" id="start">Start</button>
+</div>
+<button id="tap" aria-label="Pause or go on" hidden></button>
+<div id="pause">Paused.<br>Tap to go on.</div>
+<button class="go" id="again" hidden>Again</button>
+<script id="cues" type="application/json">
+{"length": 60.96, "cues": [[0.15, "face", "Sit back."],
+    [1.65, "face", "Both feet on the floor. Let your shoulders drop."],
+    [6.75, "face", "Close your eyes gently."],
+    [8.45, "face", "Do not squeeze them."],
+    [10.88, "dark", "A short break, not a treatment."],
+    [14.18, "dark", "Stop if it feels uncomfortable."],
+    [17.17, "dark", "Breathe in, and out."],
+    [22.19, "dark", "Breathe slowly, until you hear a soft tone."],
+    [26.19, "dark breathe", ""],
+    [47.82, "light", "Open your eyes slowly."],
+    [51.39, "light", "Blink a few times."]]}
+</script>
+<script src="../../../shared/break.js"></script>
+</body>
+</html>

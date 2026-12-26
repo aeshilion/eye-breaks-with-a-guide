@@ -1,0 +1,116 @@
+{
+  "schema": "class-builder-mapping/1",
+  "type": "health",
+  "slug": "eye-breaks-with-a-guide",
+  "course": {
+    "title": "Three Breaks for Tired Eyes",
+    "description": "Three short breaks for tired eyes. A guide shows you the start, then only the voice stays, because your eyes are closed or look out of the window. Eight films to follow along are in it too.\n\nThis is a short break, not a treatment. Stop if it feels uncomfortable. Glasses stay on, except in the film “Cover your eyes”.\n\nThe guide is an AI figure with an AI voice. Based on a book of 1920. Made by EA Projektentwicklung.",
+    "level": "Beginner",
+    "tags": [
+      "eyes",
+      "break",
+      "desk"
+    ],
+    "lastUpdated": "2026-12-26",
+    "language": "en",
+    "free": true,
+    "image": "assets/cover.jpg",
+    "setupRequirements": []
+  },
+  "modules": [
+    {
+      "number": 1,
+      "id": "01-close-your-eyes",
+      "title": "Close your eyes",
+      "knowledge": "modules/01-close-your-eyes/README.md",
+      "topics": [],
+      "slides": [
+        "modules/01-close-your-eyes/slides/01.html"
+      ],
+      "narration": [
+        "modules/01-close-your-eyes/slides/01.md"
+      ],
+      "demos": [],
+      "instructions": [
+        {
+          "title": "Close your eyes",
+          "video": "modules/01-close-your-eyes/instructions/01-close-your-eyes.mp4",
+          "index": "modules/01-close-your-eyes/instructions/01-close-your-eyes.vtt"
+        },
+        {
+          "title": "Cover your eyes",
+          "video": "modules/01-close-your-eyes/instructions/02-cover-your-eyes.mp4",
+          "index": "modules/01-close-your-eyes/instructions/02-cover-your-eyes.vtt"
+        }
+      ],
+      "labs": [],
+      "quiz": "modules/01-close-your-eyes/quiz.json"
+    },
+    {
+      "number": 2,
+      "id": "02-follow-the-dot",
+      "title": "Follow the dot",
+      "knowledge": "modules/02-follow-the-dot/README.md",
+      "topics": [],
+      "slides": [
+        "modules/02-follow-the-dot/slides/01.html"
+      ],
+      "narration": [
+        "modules/02-follow-the-dot/slides/01.md"
+      ],
+      "demos": [],
+      "instructions": [
+        {
+          "title": "From letter to letter",
+          "video": "modules/02-follow-the-dot/instructions/03-letter-to-letter.mp4",
+          "index": "modules/02-follow-the-dot/instructions/03-letter-to-letter.vtt"
+        },
+        {
+          "title": "From large to small",
+          "video": "modules/02-follow-the-dot/instructions/04-large-and-small.mp4",
+          "index": "modules/02-follow-the-dot/instructions/04-large-and-small.vtt"
+        },
+        {
+          "title": "Top and bottom of a letter",
+          "video": "modules/02-follow-the-dot/instructions/05-top-and-bottom.mp4",
+          "index": "modules/02-follow-the-dot/instructions/05-top-and-bottom.vtt"
+        },
+        {
+          "title": "From letter to fingertip",
+          "video": "modules/02-follow-the-dot/instructions/06-letter-to-fingertip.mp4",
+          "index": "modules/02-follow-the-dot/instructions/06-letter-to-fingertip.vtt"
+        }
+      ],
+      "labs": [],
+      "quiz": "modules/02-follow-the-dot/quiz.json"
+    },
+    {
+      "number": 3,
+      "id": "03-look-far-away",
+      "title": "Look far away",
+      "knowledge": "modules/03-look-far-away/README.md",
+      "topics": [],
+      "slides": [
+        "modules/03-look-far-away/slides/01.html"
+      ],
+      "narration": [
+        "modules/03-look-far-away/slides/01.md"
+      ],
+      "demos": [],
+      "instructions": [
+        {
+          "title": "Near and far",
+          "video": "modules/03-look-far-away/instructions/07-near-and-far.mp4",
+          "index": "modules/03-look-far-away/instructions/07-near-and-far.vtt"
+        },
+        {
+          "title": "From window to window",
+          "video": "modules/03-look-far-away/instructions/08-window-to-window.mp4",
+          "index": "modules/03-look-far-away/instructions/08-window-to-window.vtt"
+        }
+      ],
+      "labs": [],
+      "quiz": "modules/03-look-far-away/quiz.json"
+    }
+  ]
+}
